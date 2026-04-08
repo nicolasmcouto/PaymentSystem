@@ -1,4 +1,4 @@
-package projectPicPay.PaymentSystem.domain.User;
+package projectPicPay.PaymentSystem.domain.Enums;
 
 public enum UserType {
 
