@@ -104,4 +104,7 @@ public class User {
         this.balance = DTO.balance();
         this.userType = DTO.userType();
     }
+
+    public User() { 
+    }
 }

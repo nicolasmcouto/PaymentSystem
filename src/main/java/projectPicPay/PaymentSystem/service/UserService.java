@@ -25,29 +25,26 @@ public void validateTransaction(User sender, BigDecimal ammount) {
     if(sender.getBalance().compareTo(ammount) < 0  ){
         throw new RuntimeException("O usuario nao tem saldo suficiente");
     }
-
 }
 
 public User findUserById(Long id){
     return this.userRepository.findUserById(id).orElseThrow(() -> new RuntimeException("Usuario nao encontrado"));
-
 }
 
-public User createUser(UserDTO data){
+public User createUser(UserDTO userDTO){
 
-    User newuser = new User(data);
+    User newuser = new User(userDTO);
     this.saveUser(newuser);
     return newuser;
 }
 
 public void saveUser(User user){
     this.userRepository.save(user);
-
 }
 
 
     public List<User> getAllUsers() {
-
     return this.userRepository.findAll();
     }
+
 }
